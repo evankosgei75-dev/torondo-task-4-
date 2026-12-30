@@ -1,0 +1,7 @@
+item,when,unit,unit_cost_inr,units_per_village,paid_by,notes
+Interest on first appliance instalments,year 1 only,customer,300,25,company,Interest-free instalments for first buyers
+Interest on top-up instalments,every year from year 2,customer,300,4,company,New buyers in later years
+Energy mitra fee,every year,month,4000,12,company,One trained local helper per village
+Village demonstration camp,year 1 only,camp,12000,1,company,
+"Shared flour mill, company share",year 1 only,machine,14000,1,company,The customer committee paid the other half
+Field officer visits,every year,visit,1500,6,company,Fuel and allowance
